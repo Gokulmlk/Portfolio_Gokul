@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Gokul Malik— Portfolio</title>
+
+  <!-- Font Awesome for icons -->
+    <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    integrity="sha512-papm0sY7+YwKXzLZbKXzVbE7zYwKXzLZbKXzVbE7zYwKXzLZbKXzVbE7zYwKXzLZbKXzVbE7zYwKXzLZbKXzVbE7zYw=="
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"
+  />
+
+  <!-- Social media icons for compatibility -->
+   <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+  />
+
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- Theme toggle -->
+  <input type="checkbox" id="theme-toggle" class="theme-toggle" aria-label="Toggle theme (visual only)" />
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="nav-glass">
+      <div class="logo"><h2>Gokul</h2></div>
+
+      <nav aria-label="Main navigation" class="nav-links" id="nav-links">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#certs">Certifications</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Theme toggle switch -->
+      <label for="theme-toggle" class="toggle-switch" title="Day / Night toggle">
+        <span class="sun">☀️</span>
+        <span class="switch-ball"></span>
+        <span class="moon">🌙</span>
+      </label>
+
+      <!-- Mobile Menu Button -->
+      <button class="menu-icon" id="menu-icon" aria-label="Open menu">
+        <i class="fas fa-bars"></i>
+      </button>
+
+    </div>
+  </header>
+
+  <!-- Mobile Menu -->
+  <nav class="mobile-menu" id="mobile-menu" aria-hidden="true">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#certs">Certifications</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <main>
+    <!-- Home Section -->
+    <section id="home" class="home section-glass">
+      <div class="home-left">
+        <h4>Hello, I'm</h4>
+        <h1 class="hero-title">Gokul Malik</h1>
+        <p class="hero-sub">Hi Everyone I am a full-stack developer.</p>
+
+        <div class="hero-ctas">
+          <a class="btn primary" href="resume.pdf" download>Download Resume</a>
+          <a class="btn outline" href="#contact">Hire Me</a>
+
+        </div>
+
+        <div class="socials">
+           <a href="https://facebook.com" target="_blank"><i class="fab fa-facebook"></i></a>
+           <a href="https://instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+           <a href="https://twitter.com" target="_blank"><i class="fab fa-twitter"></i></a>
+           <a href="https://linkedin.com" target="_blank"><i class="fab fa-linkedin"></i></a>
+
+        </div>
+      </div>
+
+      <div class="home-right">
+        <div class="profile-plate">
+          <img src="images/malik.JPG" alt="Marvin Quilo" class="profile-img" />
+          <div class="glow-ring"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="about section-glass">
+      <h2>About Me</h2>
+      <div class="about-grid">
+        <div class="about-img-wrap">
+          <img src="images/malik.JPG" alt="About Gokul" class="about-img" />
+        </div>
+        <div class="about-content">
+          <p>
+            I’m Gokul Malik, a recent B.Tech Computer Science graduate (2024) with a strong passion for front-end development and UI/UX design. 
+            I love creating interactive, accessible, and user-friendly web experiences. I’m currently focused on learning Full Stack Web Development 
+            using the MERN stack, and I’m also deeply interested in exploring Web3 technologies and AI/ML to build innovative and intelligent digital 
+            solutions.
+          </p>
+          <p>
+            I specialize in HTML, CSS, JavaScript, and modern design tools. I’m currently working on projects
+            that explore motion, accessibility, and minimal interfaces.
+          </p>
+          <a class="btn primary" href="#projects">Read More</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="skills section-glass">
+      <h2>My Skills</h2>
+      <div class="skills-grid">
+        <div class="skill"><div class="skill-head"><span>HTML</span><span>90%</span></div><div class="progress"><span class="progress-fill" style="--w:90%"></span></div></div>
+        <div class="skill"><div class="skill-head"><span>CSS</span><span>85%</span></div><div class="progress"><span class="progress-fill" style="--w:85%"></span></div></div>
+        <div class="skill"><div class="skill-head"><span>JavaScript</span><span>75%</span></div><div class="progress"><span class="progress-fill" style="--w:75%"></span></div></div>
+        <div class="skill"><div class="skill-head"><span>React</span><span>70%</span></div><div class="progress"><span class="progress-fill" style="--w:70%"></span></div></div>
+      </div>
+    </section>
+
+    <!-- Certifications -->
+    <section id="certs" class="certs section-glass">
+      <h2>Certifications</h2>
+      <div class="cert-grid">
+        <article class="cert-card"><h3>Web Development</h3><p>Issued: 2024</p><a class="btn cert-btn" href="" target="_blank">View</a></article>
+        <article class="cert-card"><h3>Web3</h3><p>Issued: 2024</p><a class="btn cert-btn" href="" target="_blank">View</a></article>
+        <article class="cert-card"><h3>Full-Stack Development</h3><p>Issued: 2024</p><a class="btn cert-btn" href="" target="_blank">View</a></article>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="projects section-glass">
+      <h2>Projects</h2>
+      <div class="projects-grid">
+        <div class="project-card">
+          <img src="images/paytm.webp" alt="Paytm Transaction System" />
+          <div class="overlay">
+            <h4>Paytm Transaction System</h4>
+            <p>Secure digital wallet interface with transaction tracking and glass UI.</p>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <img src="images/pgmngment.webp" alt="PG Management System" />
+          <div class="overlay">
+            <h4>PG Management System</h4>
+            <p>Manage tenants, payments, and room allocations in real-time.</p>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <img src="images/cafemngment.webp" alt="Café Management System" />
+          <div class="overlay">
+            <h4>Café Management Project</h4>
+            <p>POS and inventory tracking app with modern responsive design.</p>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <img src="images/discordbot.png" alt="Discord Bot Project" />
+          <div class="overlay">
+            <h4>Discord Bot</h4>
+            <p>Automation bot that handles moderation and community tasks.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="contact section-glass">
+      <h2>Contact Me</h2>
+      <form class="contact-form" action="#" method="post">
+        <input type="text" placeholder="Your Name" required />
+        <input type="email" placeholder="Your Email" required />
+        <textarea rows="5" placeholder="Your Message" required></textarea>
+        <button type="submit" class="btn primary">Send Message</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+  <div class="footer-glass">
+    <p>© 2025 Gokul Malik — All Rights Reserved</p>
+    <div class="footer-buttons">
+      <a href="tel:+917787900625" class="btn footer-btn">📞 Call</a>
+      <a href="mailto:gokulmlk21@gmail.com" class="btn footer-btn">✉️ Email</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
